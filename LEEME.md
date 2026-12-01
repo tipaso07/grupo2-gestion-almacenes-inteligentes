@@ -13,7 +13,7 @@ Aplicación con Python y Streamlit
 - `grupo2_abrir.bat`: acceso rápido en Windows
 - `dataset/`: carpeta para los csv de Mendeley Data
 
-## Configuración
+
 
 Pon los archivos de Mendeley Data a `dataset/`:
 
