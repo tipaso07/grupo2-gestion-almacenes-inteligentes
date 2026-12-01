@@ -6,6 +6,7 @@
     --borde: #E5E9F1;
 }
 
+
 /* Estructura principal */
 html, body, [data-testid="stAppViewContainer"], [data-testid="stMain"] {
     background: var(--blanco);
